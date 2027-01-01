@@ -186,5 +186,22 @@
     "nsfw": true,
     "transparentPreview": true,
     "preview": "models/Alex/fb3reflection.webp"
+  },
+  {
+    "name": "2Tailed_Kostya_the_fox",
+    "displayName": "'2Tailed' Kostya the fox",
+    "description": "Герой родившись с особенностью.. испытывает волю к приключениям, найдя друзей и свою любовь в лице постоянно деформирующего нечто - он движется дальше! Ибо такого его предназначение\n\n[b][url=https://x.com/KostyaGame674]Twitter[/url][/b]\n[b][url=https://twotailedkostya.straw.page/]straw page[/url][/b]\n[b][url=https://toyhou.se/2Tailed_KostyaGame]toyhouse[/url][/b]\n[b][url=https://magma.com/artist/twotailed-kostyagame/gallery]magma[/url][/b]",
+    "tags": [
+      "gift",
+      "OC",
+      "Mobian"
+    ],
+    "startFrames": 0,
+    "idleFrames": 0,
+    "fps": 24,
+    "renders": [],
+    "videos": [],
+    "comingSoon": true,
+    "preview": "models/2Tailed_Kostya_the_fox/TAUNT1.webp"
   }
 ]
